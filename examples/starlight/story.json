@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "title": "Starlight Signal",
+    "start": "ss_01",
+    "version": "1.0.0",
+    "chapters": [
+      {
+        "label": "The Last Train",
+        "start": "ss_01",
+        "desc": "One letter. One night. Three possible futures."
+      }
+    ],
+    "characters": [
+      {
+        "id": "elena",
+        "name": "Elena",
+        "bio": "A technical engineer who must decide whether to leave the coast.",
+        "role": "Heroine"
+      }
+    ],
+    "achievements": []
+  },
+  "nodes": {
+    "ss_01": {
+      "bg": "station",
+      "speaker": "Narrator",
+      "text": "The last train is delayed. Beyond the platform, the sea disappears into the rain. My phone lights up with a message from Elena.",
+      "next": "ss_02"
+    },
+    "ss_02": {
+      "bg": "station",
+      "speaker": "You",
+      "text": "Three years, and she still knows exactly which station I will be at.",
+      "next": "ss_03"
+    },
+    "ss_03": {
+      "bg": "station",
+      "speaker": "Narrator",
+      "text": "Her message is only six words: Please come before the last train.",
+      "next": "ss_04"
+    },
+    "ss_04": {
+      "bg": "cafe",
+      "speaker": "Elena",
+      "text": "You came. I was beginning to think the weather had finally won.",
+      "next": "ss_05"
+    },
+    "ss_05": {
+      "bg": "cafe",
+      "speaker": "You",
+      "text": "It tried. I had to rescue my umbrella from a very determined puddle.",
+      "next": "ss_06"
+    },
+    "ss_06": {
+      "bg": "cafe",
+      "speaker": "Elena",
+      "text": "I ordered your coffee. Unless you have suddenly become a responsible adult who drinks tea.",
+      "next": "ss_07"
+    },
+    "ss_07": {
+      "bg": "cafe",
+      "speaker": "Narrator",
+      "text": "She pushes a cup toward me. A cream envelope lies between us, with a silver star charm resting on top.",
+      "next": "ss_08"
+    },
+    "ss_08": {
+      "bg": "cafe",
+      "speaker": "Elena",
+      "text": "I got the job in the northern observatory. The train leaves tonight. I wanted you to hear it from me.",
+      "choice": [
+        {
+          "text": "Tell her you are proud of her.",
+          "effects": {
+            "trust": 1
+          },
+          "next": "ss_proud"
+        },
+        {
+          "text": "Ask why she waited until tonight.",
+          "effects": {
+            "honesty": 1
+          },
+          "next": "ss_why"
+        }
+      ]
+    },
+    "ss_proud": {
+      "bg": "cafe",
+      "speaker": "You",
+      "text": "You worked for this for years. Of course they chose you.",
+      "next": "ss_proud2"
+    },
+    "ss_proud2": {
+      "bg": "cafe",
+      "speaker": "Elena",
+      "text": "Thank you. I was afraid you would hear the part about leaving and forget the rest.",
+      "next": "ss_09"
+    },
+    "ss_why": {
+      "bg": "cafe",
+      "speaker": "You",
+      "text": "Why tonight? We could have had more than one cup of coffee to talk about this.",
+      "next": "ss_why2"
+    },
+    "ss_why2": {
+      "bg": "cafe",
+      "speaker": "Elena",
+      "text": "Because every time I tried to tell you, I imagined losing something before I even left.",
+      "next": "ss_09"
+    },
+    "ss_09": {
+      "bg": "letter",
+      "speaker": "Narrator",
+      "text": "She slides the envelope across the table. The charm is the one I gave her at the summer festival, years ago.",
+      "next": "ss_10"
+    },
+    "ss_10": {
+      "bg": "cafe",
+      "speaker": "Elena",
+      "text": "It's not a goodbye letter. At least, I don't want it to be. But I need to know what you want.",
+      "choice": [
+        {
+          "text": "Open the letter and be honest.",
+          "effects": {
+            "honesty": 1,
+            "trust": 2
+          },
+          "next": "ss_open"
+        },
+        {
+          "text": "Leave it sealed and ask her to explain.",
+          "effects": {
+            "trust": 1
+          },
+          "next": "ss_sealed"
+        }
+      ]
+    },
+    "ss_open": {
+      "bg": "letter",
+      "speaker": "Narrator",
+      "text": "Inside is a sketch of a tiny house beneath a sky full of stars. Two cups sit on the windowsill. Underneath, she has written: Somewhere, someday.",
+      "next": "ss_open2"
+    },
+    "ss_open2": {
+      "bg": "cafe",
+      "speaker": "You",
+      "text": "I thought silence would protect us. Maybe it only made us strangers.",
+      "next": "ss_11"
+    },
+    "ss_sealed": {
+      "bg": "cafe",
+      "speaker": "You",
+      "text": "I'd rather hear what you have to say than read what you were afraid to say.",
+      "next": "ss_sealed2"
+    },
+    "ss_sealed2": {
+      "bg": "cafe",
+      "speaker": "Elena",
+      "text": "I want to try. Not because of the past, but because of what we might still become.",
+      "next": "ss_11"
+    },
+    "ss_11": {
+      "bg": "cafe",
+      "speaker": "Narrator",
+      "text": "The café owner switches off the light above the counter. A distant bell announces that the last train is nearly ready.",
+      "next": "ss_12"
+    },
+    "ss_12": {
+      "bg": "cafe",
+      "speaker": "Elena",
+      "text": "I won't ask you to abandon your life. I also won't pretend I don't wish you were part of mine.",
+      "next": "ss_13"
+    },
+    "ss_13": {
+      "bg": "cafe",
+      "speaker": "You",
+      "text": "Then maybe the question isn't whether the distance is too far. It's whether we are willing to cross it.",
+      "next": "ss_14"
+    },
+    "ss_14": {
+      "bg": "station",
+      "speaker": "Narrator",
+      "text": "We walk onto the platform. The rain has softened to a mist. Her train waits beneath the amber lights.",
+      "next": "ss_15"
+    },
+    "ss_15": {
+      "bg": "station",
+      "speaker": "Elena",
+      "text": "What should we do?",
+      "choice": [
+        {
+          "text": "Ask her to build a future together.",
+          "next": "ss_branch"
+        },
+        {
+          "text": "Promise to stay in touch, without rushing.",
+          "next": "ss_friend"
+        },
+        {
+          "text": "Let her go, with gratitude.",
+          "next": "ss_goodbye"
+        }
+      ]
+    },
+    "ss_branch": {
+      "type": "branch",
+      "branches": [
+        {
+          "when": "trust >= 2",
+          "next": "ss_love"
+        }
+      ],
+      "else": "ss_friend"
+    },
+    "ss_love": {
+      "bg": "station",
+      "speaker": "You",
+      "text": "Let's choose each other. Not tonight at any cost, but tomorrow, and the day after, with a plan we both believe in.",
+      "next": "ss_love2"
+    },
+    "ss_love2": {
+      "bg": "station",
+      "speaker": "Elena",
+      "text": "Then visit me when the snow melts. I'll show you the stars from the ridge.",
+      "next": "ss_love3"
+    },
+    "ss_love3": {
+      "bg": "dawn",
+      "speaker": "Narrator",
+      "text": "Three months later, I step off another train. The sky is gold. Elena is waiting on the platform, wearing the same silver star.",
+      "next": "ss_love4"
+    },
+    "ss_love4": {
+      "bg": "dawn",
+      "speaker": "Elena",
+      "text": "You really came all this way just to see me?",
+      "next": "ss_love5"
+    },
+    "ss_love5": {
+      "bg": "dawn",
+      "speaker": "You",
+      "text": "Some promises are worth the distance.",
+      "next": "ss_end_love"
+    },
+    "ss_end_love": {
+      "type": "ending",
+      "title": "Starlight Signal",
+      "subtitle": "A future chosen together, one journey at a time.",
+      "route": "Together",
+      "unlock": "ss_together"
+    },
+    "ss_friend": {
+      "bg": "station",
+      "speaker": "You",
+      "text": "We don't need to decide everything tonight. Let's call on Sunday. No grand promises, just a beginning.",
+      "next": "ss_friend2"
+    },
+    "ss_friend2": {
+      "bg": "station",
+      "speaker": "Elena",
+      "text": "Sunday. I can do Sunday. And I expect a detailed report on your umbrella situation.",
+      "next": "ss_friend3"
+    },
+    "ss_friend3": {
+      "bg": "dawn",
+      "speaker": "Narrator",
+      "text": "By spring, the calls have become a familiar part of our weeks. We are learning to be close without demanding an answer.",
+      "next": "ss_end_friend"
+    },
+    "ss_end_friend": {
+      "type": "ending",
+      "title": "Open Signal",
+      "subtitle": "The future remains unwritten, and that is enough.",
+      "route": "Hope",
+      "unlock": "ss_hope"
+    },
+    "ss_goodbye": {
+      "bg": "station",
+      "speaker": "You",
+      "text": "I think we both deserve to move forward. Thank you for asking me here. I will remember this night.",
+      "next": "ss_goodbye2"
+    },
+    "ss_goodbye2": {
+      "bg": "station",
+      "speaker": "Elena",
+      "text": "I will too. Take the charm. It was yours before it was mine.",
+      "next": "ss_goodbye3"
+    },
+    "ss_goodbye3": {
+      "bg": "night",
+      "speaker": "Narrator",
+      "text": "The train disappears. I close my hand around the little silver star, and watch the signal turn green. Some goodbyes make room for new beginnings.",
+      "next": "ss_end_goodbye"
+    },
+    "ss_end_goodbye": {
+      "type": "ending",
+      "title": "The Last Train",
+      "subtitle": "A kind goodbye, and a life that continues.",
+      "route": "Farewell",
+      "unlock": "ss_farewell"
+    }
+  }
+}

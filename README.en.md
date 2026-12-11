@@ -40,3 +40,7 @@ For schema details see `docs/STORY_SCHEMA.md`. For AI-assisted development see `
 ## License
 
 MIT. Verify redistribution rights for any third-party assets you add.
+
+## Play Starlight Signal
+
+[Download the offline English visual novel](https://github.com/bettercallcaleb/galgame-web-engine/releases/download/starlight-v1.0.0/Starlight-Signal.html) or [view the example source](examples/starlight/README.md). Open the downloaded HTML in a browser.

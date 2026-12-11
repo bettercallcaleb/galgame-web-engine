@@ -27,6 +27,16 @@
 
 ---
 
+## Play a complete visual novel — Starlight Signal
+
+[Download the standalone game](https://github.com/bettercallcaleb/galgame-web-engine/releases/download/starlight-v1.0.0/Starlight-Signal.html) · [Example source and build instructions](examples/starlight/README.md)
+
+<p align="center">
+  <img src="examples/starlight/assets/cafe.webp" alt="Elena in a rainy railway café" width="85%" />
+</p>
+
+A short English visual novel with 38 story nodes, five illustrated scenes and three endings. Download one HTML file and open it in your browser; no server, dependencies or internet connection required.
+
 ## ✨ Showcase
 
 <p align="center">

@@ -1,0 +1,61 @@
+{
+  "purpose": "Free engine evaluation demo",
+  "generation": "Local GPU inference",
+  "assets": [
+    {
+      "name": "station",
+      "seed": 126011,
+      "prompt": "Original hand-painted anime visual novel illustration, elegant cinematic cel shading, finely painted backgrounds, muted indigo and amber palette, beautiful natural lighting, 16:9 horizontal composition. No letters, text, watermark, interface or borders. Quiet coastal railway station in heavy blue evening rain, warm amber lamps, empty platform, wet tracks, distant sea and a red signal light, dramatic perspective.",
+      "checkpoint": "37230cd77d377c0be0acc06d628fd8a6e978e23eb2c530b73fa98df54ef62557",
+      "sha256": "5978c1ec1629c94373afa79e3327fdae31141131eb1100c50459614507d14ea6",
+      "width": 1152,
+      "height": 640,
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "steps": 8
+    },
+    {
+      "name": "cafe",
+      "seed": 126012,
+      "prompt": "Original hand-painted anime visual novel illustration, elegant cinematic cel shading, finely painted backgrounds, muted indigo and amber palette, beautiful natural lighting, 16:9 horizontal composition. No letters, text, watermark, interface or borders. Elena, a 26-year-old adult woman with shoulder-length dark chestnut hair, straight bangs, small silver star pendant, cream knit cardigan over a navy dress, brown eyes. Seated across from viewer at a cozy railway caf\u00e9 table, two cups of coffee, one sealed cream envelope, rain on windows, warm lamplight, gentle hesitant smile, waist-up composition, face in upper center.",
+      "checkpoint": "37230cd77d377c0be0acc06d628fd8a6e978e23eb2c530b73fa98df54ef62557",
+      "sha256": "e350b167db8f3f8024d6f8a156cafbd778d9eeb39bbf0fcf8dc33c87b1ee691c",
+      "width": 1152,
+      "height": 640,
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "steps": 8
+    },
+    {
+      "name": "letter",
+      "seed": 126013,
+      "prompt": "Original hand-painted anime visual novel illustration, elegant cinematic cel shading, finely painted backgrounds, muted indigo and amber palette, beautiful natural lighting, 16:9 horizontal composition. No letters, text, watermark, interface or borders. Close-up of a closed cream paper envelope with a small silver star charm resting on a dark wooden cafe table beside two porcelain cups, amber lamplight, raindrops on window in distance, no writing.",
+      "checkpoint": "37230cd77d377c0be0acc06d628fd8a6e978e23eb2c530b73fa98df54ef62557",
+      "sha256": "52a2a0bc2025b65a115227f5dc1ebeae91e96e5d52c1b4a9ea0fae37dff6092c",
+      "width": 1152,
+      "height": 640,
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "steps": 8
+    },
+    {
+      "name": "dawn",
+      "seed": 126014,
+      "prompt": "Original hand-painted anime visual novel illustration, elegant cinematic cel shading, finely painted backgrounds, muted indigo and amber palette, beautiful natural lighting, 16:9 horizontal composition. No letters, text, watermark, interface or borders. Elena, a 26-year-old adult woman with shoulder-length dark chestnut hair, straight bangs, small silver star pendant, cream knit cardigan over a navy dress, brown eyes. Standing on a quiet seaside railway platform at sunrise, gentle hopeful smile, sea breeze in hair, distant blue ocean and soft golden light, waist-up, face in upper center.",
+      "checkpoint": "37230cd77d377c0be0acc06d628fd8a6e978e23eb2c530b73fa98df54ef62557",
+      "sha256": "b1d210b3273306716c12db7e474a94b4ebeda083b539d80b12123e6f5ce86073",
+      "width": 1152,
+      "height": 640,
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "steps": 8
+    },
+    {
+      "name": "night",
+      "seed": 126025,
+      "prompt": "Original hand-painted anime visual novel illustration, elegant cinematic cel shading, finely painted backgrounds, muted indigo and amber palette, beautiful natural lighting, 16:9 horizontal composition. No letters, text, watermark, interface or borders. Pure environmental landscape, absolutely deserted coastal railway platform viewed from far away, no people, no person, no figures or silhouettes, a single amber lamp reflected in rainwater, empty tracks vanishing into distant indigo clouds, bittersweet stillness.",
+      "checkpoint": "37230cd77d377c0be0acc06d628fd8a6e978e23eb2c530b73fa98df54ef62557",
+      "sha256": "47d41f596184671d27290f3f3b940b348ceca7301bb917d0d73af55e4f836268",
+      "width": 1152,
+      "height": 640,
+      "model": "Qwen/Qwen-Image-2.1-Turbo",
+      "steps": 8
+    }
+  ]
+}
