@@ -1,304 +1,1198 @@
 {
   "meta": {
-    "title": "Starlight Signal",
-    "start": "ss_01",
-    "version": "1.0.0",
+    "title": "Starlight Signal: The Last Station",
+    "start": "v2_open_01",
+    "version": "2.0.0",
     "chapters": [
       {
-        "label": "The Last Train",
-        "start": "ss_01",
-        "desc": "One letter. One night. Three possible futures."
+        "label": "The Last Station",
+        "start": "v2_open_01",
+        "desc": "Return to Bellweather and choose your future."
       }
     ],
     "characters": [
       {
         "id": "elena",
         "name": "Elena",
-        "bio": "A technical engineer who must decide whether to leave the coast.",
+        "portrait": "cafe",
+        "bio": "An engineer pursuing a career at a mountain observatory, and your former first love.",
         "role": "Heroine"
+      },
+      {
+        "id": "maya",
+        "name": "Maya",
+        "portrait": "maya",
+        "bio": "The owner of Bellweather's railway café, with ambitions beyond the town.",
+        "role": "Heroine"
+      },
+      {
+        "id": "iris",
+        "name": "Iris",
+        "portrait": "iris",
+        "bio": "A researcher piecing together the station's history.",
+        "role": "Heroine"
+      },
+      {
+        "id": "owen",
+        "name": "Owen",
+        "portrait": "owen",
+        "bio": "The stationmaster and your father's former colleague.",
+        "role": "Supporting character"
       }
     ],
     "achievements": []
   },
   "nodes": {
-    "ss_01": {
+    "v2_open_01": {
       "bg": "station",
       "speaker": "Narrator",
-      "text": "The last train is delayed. Beyond the platform, the sea disappears into the rain. My phone lights up with a message from Elena.",
-      "next": "ss_02"
+      "text": "At 9:17 on a Friday evening, I return to Bellweather for the first time in four years. The railway follows the coast so closely that, when the tide is high, the sea seems to breathe beneath the wheels. Tonight the windows are black with rain.",
+      "next": "v2_open_02"
     },
-    "ss_02": {
-      "bg": "station",
-      "speaker": "You",
-      "text": "Three years, and she still knows exactly which station I will be at.",
-      "next": "ss_03"
-    },
-    "ss_03": {
+    "v2_open_02": {
       "bg": "station",
       "speaker": "Narrator",
-      "text": "Her message is only six words: Please come before the last train.",
-      "next": "ss_04"
+      "text": "I have come to collect a box from my late father's workshop. My return ticket is for the 11:40 train, the last service of the day. Tomorrow I am supposed to be back in the city, where nobody asks why I never visit home.",
+      "next": "v2_open_03"
     },
-    "ss_04": {
-      "bg": "cafe",
-      "speaker": "Elena",
-      "text": "You came. I was beginning to think the weather had finally won.",
-      "next": "ss_05"
+    "v2_open_03": {
+      "bg": "station",
+      "speaker": "Narrator",
+      "text": "The station looks smaller than I remember. Someone has painted over the old timetable, and a laminated notice on the door announces that Bellweather will close permanently on Monday. I read it twice. The second reading does not make it less true.",
+      "next": "v2_open_04"
     },
-    "ss_05": {
-      "bg": "cafe",
+    "v2_open_04": {
+      "bg": "station",
       "speaker": "You",
-      "text": "It tried. I had to rescue my umbrella from a very determined puddle.",
-      "next": "ss_06"
+      "text": "Dad used to say this station was a place people passed through, not a place they left behind. I wonder how he would have felt about that notice. Probably annoyed that someone had used the wrong type of screws to attach it.",
+      "next": "v2_open_05"
     },
-    "ss_06": {
+    "v2_open_05": {
+      "bg": "station",
+      "speaker": "Narrator",
+      "text": "My phone vibrates. The name on the screen belongs to a person I have not called in a very long time. The message reads: Come to Maya's café before the last train. There is something you need to see. — Elena.",
+      "next": "v2_open_06"
+    },
+    "v2_open_06": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "Well, look what the tide washed in. Four years and not even a Christmas card. Before you say anything, I know you moved to the city, not to a remote monastery. Sit down. You look like someone who has forgotten what decent coffee tastes like.",
+      "next": "v2_open_07"
+    },
+    "v2_open_07": {
+      "bg": "maya",
+      "speaker": "You",
+      "text": "I thought you'd sold the place. The last photo I saw had a big For Sale sign in the window. And there was a rumor you were opening a restaurant somewhere warm. Somewhere with customers who don't spend twenty minutes discussing whether it's going to rain.",
+      "next": "v2_open_08"
+    },
+    "v2_open_08": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "I did sell the fancy espresso machine. The café is another story. My mother left it to me, and apparently my brain has decided that selling a building is the same as selling the people who used to sit inside it. Very inconvenient.",
+      "next": "v2_open_09"
+    },
+    "v2_open_09": {
       "bg": "cafe",
       "speaker": "Elena",
-      "text": "I ordered your coffee. Unless you have suddenly become a responsible adult who drinks tea.",
-      "next": "ss_07"
+      "text": "Hey. I wasn't sure you'd come. I almost deleted the message after sending it. I had this whole speech prepared, actually. Something extremely mature about how we shouldn't make a big deal of seeing each other again. I forgot every word when you walked in.",
+      "next": "v2_open_10"
     },
-    "ss_07": {
+    "v2_open_10": {
       "bg": "cafe",
       "speaker": "Narrator",
-      "text": "She pushes a cup toward me. A cream envelope lies between us, with a silver star charm resting on top.",
-      "next": "ss_08"
+      "text": "Elena has a silver star on a chain around her neck. I recognize it immediately: a souvenir from the summer fair, bought with two weeks of my paper-route money. I thought she had thrown it away when we stopped writing to each other.",
+      "next": "v2_open_11"
     },
-    "ss_08": {
+    "v2_open_11": {
       "bg": "cafe",
       "speaker": "Elena",
-      "text": "I got the job in the northern observatory. The train leaves tonight. I wanted you to hear it from me.",
-      "choice": [
-        {
-          "text": "Tell her you are proud of her.",
-          "effects": {
-            "trust": 1
-          },
-          "next": "ss_proud"
-        },
-        {
-          "text": "Ask why she waited until tonight.",
-          "effects": {
-            "honesty": 1
-          },
-          "next": "ss_why"
-        }
-      ]
+      "text": "I'm leaving tonight, too. The observatory up north offered me a maintenance engineering position. Actual mountain skies, actual equipment, and a contract that doesn't expire every six months. I wanted to tell you before I disappeared into another place with unreliable phone reception.",
+      "next": "v2_open_12"
     },
-    "ss_proud": {
-      "bg": "cafe",
-      "speaker": "You",
-      "text": "You worked for this for years. Of course they chose you.",
-      "next": "ss_proud2"
-    },
-    "ss_proud2": {
-      "bg": "cafe",
-      "speaker": "Elena",
-      "text": "Thank you. I was afraid you would hear the part about leaving and forget the rest.",
-      "next": "ss_09"
-    },
-    "ss_why": {
-      "bg": "cafe",
-      "speaker": "You",
-      "text": "Why tonight? We could have had more than one cup of coffee to talk about this.",
-      "next": "ss_why2"
-    },
-    "ss_why2": {
-      "bg": "cafe",
-      "speaker": "Elena",
-      "text": "Because every time I tried to tell you, I imagined losing something before I even left.",
-      "next": "ss_09"
-    },
-    "ss_09": {
+    "v2_open_12": {
       "bg": "letter",
       "speaker": "Narrator",
-      "text": "She slides the envelope across the table. The charm is the one I gave her at the summer festival, years ago.",
-      "next": "ss_10"
+      "text": "She sets a cream envelope on the table. Before I can reach for it, the door opens and a woman in a blue scarf steps in, carrying a notebook wrapped in a plastic bag. Maya looks at the clock and mutters something about dramatic timing.",
+      "next": "v2_open_13"
     },
-    "ss_10": {
+    "v2_open_13": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "Sorry. The archive roof has a leak and the bucket is winning. You must be the person whose father repaired the station's signal equipment. I'm Iris, from the local historical society. I'm looking for something he wrote, and I'm hoping you can help.",
+      "next": "v2_open_14"
+    },
+    "v2_open_14": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "The council says the station has no documented community function beyond passenger service. That's why the operator won't fund repairs. But the original agreement apparently contains a clause about emergency shelter and community use. The copy we have is missing the signed attachment.",
+      "next": "v2_open_15"
+    },
+    "v2_open_15": {
+      "bg": "station",
+      "speaker": "Owen",
+      "text": "And before anyone starts digging through my office, remember that I am still responsible for that equipment until Monday morning. I can give you access to the old paper records, not permission to touch a single lever. Understood? Good. I have enough paperwork already.",
+      "next": "v2_open_16"
+    },
+    "v2_open_16": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "Here's the exciting part. The council's special review closes at eleven tonight. Iris wants to submit the missing attachment, if it exists. Elena wants to catch a train. I want my café to survive. And you, apparently, want a cardboard box. Welcome back.",
+      "next": "v2_first"
+    },
+    "v2_first": {
       "bg": "cafe",
       "speaker": "Elena",
-      "text": "It's not a goodbye letter. At least, I don't want it to be. But I need to know what you want.",
+      "text": "We have a little time before the review closes. I can wait here, but I would rather not spend the whole evening pretending nothing has changed. Where do you want to start?",
       "choice": [
         {
-          "text": "Open the letter and be honest.",
-          "effects": {
-            "honesty": 1,
-            "trust": 2
-          },
-          "next": "ss_open"
+          "text": "Help Iris search the archive.",
+          "next": "v2_archive_a_01",
+          "effects": {}
         },
         {
-          "text": "Leave it sealed and ask her to explain.",
-          "effects": {
-            "trust": 1
-          },
-          "next": "ss_sealed"
+          "text": "Help Maya understand the community records.",
+          "next": "v2_cafe_a_01",
+          "effects": {}
         }
       ]
     },
-    "ss_open": {
+    "v2_archive_a_01": {
+      "bg": "archive",
+      "speaker": "Narrator",
+      "text": "The archive occupies a narrow room behind the old ticket office. It smells of damp wool and paper. Shelves are labeled by decade rather than subject. Iris hands me a towel, then apologizes for the towel, which has the name of a rival historical society embroidered on it.",
+      "next": "v2_archive_a_02"
+    },
+    "v2_archive_a_02": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "Everyone thinks history is about finding remarkable things. Mostly it's about explaining why an unremarkable thing deserves to be kept. This station has a wonderful collection of maintenance reports, but the town only hears about them when someone wants to demolish the building.",
+      "next": "v2_archive_a_03"
+    },
+    "v2_archive_a_03": {
+      "bg": "archive",
+      "speaker": "You",
+      "text": "My father organized things by date, then by the name of the person who had asked for the repair. If he thought a document might matter later, he made a second copy. He kept them in a folder marked spare parts, which confused absolutely everybody.",
+      "next": "v2_archive_a_04"
+    },
+    "v2_archive_a_04": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "That would explain the inventory entry I found. There's a folder listed as 'winter spares' even though the contents are described as correspondence. I spent an afternoon looking for a missing box of fuses. I may owe the archivist an apology.",
+      "next": "v2_archive_a_05"
+    },
+    "v2_archive_a_05": {
+      "bg": "archive",
+      "speaker": "Narrator",
+      "text": "We find a carbon copy of a letter from the railway manager, dated 1987. The text refers to an attached schedule allowing the station waiting room to serve as a storm shelter. A hand-written note identifies the council clerk who witnessed the signing.",
+      "next": "v2_archive_a_06"
+    },
+    "v2_archive_a_06": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "This proves an attachment existed, but it doesn't establish what was actually signed. The date and witness are useful. If the original turns up, I can cross-reference them. I wish more people understood that being excited about evidence isn't the same as being allowed to skip verification.",
+      "next": "v2_archive_a_07"
+    },
+    "v2_archive_a_07": {
+      "bg": "archive",
+      "speaker": "Narrator",
+      "text": "In a second folder, I find a photograph of my father standing beside a volunteer crew. He is younger than I am now. His shirt is untucked and he is holding a broken kettle. On the back, someone wrote: First winter, thirty-six people, nobody turned away.",
+      "next": "v2_archive_a_08"
+    },
+    "v2_archive_a_08": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "You don't have to give me the photograph. But would you let me make a copy of the date and the caption? It is your family's memory first. The town's history doesn't automatically own every piece of it.",
+      "next": "v2_archive_decision"
+    },
+    "v2_archive_decision": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "We can spend the next few minutes checking the old index for the witness's file, or we can go back now. I can tell you're thinking about that photograph.",
+      "choice": [
+        {
+          "text": "Check the witness index together.",
+          "next": "v2_archive_evidence_01",
+          "effects": {
+            "evidence": 1
+          }
+        },
+        {
+          "text": "Keep the photo private and return to the café.",
+          "next": "v2_archive_private_01",
+          "effects": {}
+        }
+      ]
+    },
+    "v2_archive_evidence_01": {
+      "bg": "archive",
+      "speaker": "Narrator",
+      "text": "The index sends us to a bundle of council receipts. We find the witness's original register entry, complete with a stamp and a reference number. Iris photographs the public record, writes down its location, and makes me read the number aloud before she closes the folder.",
+      "next": "v2_archive_evidence_02"
+    },
+    "v2_archive_evidence_02": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "There. Not a dramatic discovery, but a reliable one. Even if tonight goes badly, this survives. Thank you for not treating the paperwork as an obstacle to a happy ending.",
+      "next": "v2_middle_01"
+    },
+    "v2_archive_private_01": {
+      "bg": "archive",
+      "speaker": "Narrator",
+      "text": "I slip the photograph back into its folder. Iris does not ask again. Instead she records the reference to the carbon copy and leaves a note marking where the next researcher should look. Her restraint makes the room feel less like a museum and more like a conversation.",
+      "next": "v2_archive_private_02"
+    },
+    "v2_archive_private_02": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "Sometimes leaving something alone is the most respectful decision you can make. I can work with the public record. Let's get you a coffee before Maya starts charging us for occupying her chairs in absentia.",
+      "next": "v2_middle_01"
+    },
+    "v2_cafe_a_01": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "The trouble is that a station can be busy without looking profitable on a spreadsheet. People come here to wait for rides, to borrow a phone, to warm up when their power goes out. None of that buys enough tickets to show up in a passenger report.",
+      "next": "v2_cafe_a_02"
+    },
+    "v2_cafe_a_02": {
+      "bg": "maya",
+      "speaker": "Narrator",
+      "text": "She pulls a thick folder out from under the counter. Inside are catering invoices, handwritten volunteer schedules, and a list of winter storms. Every page has a different coffee stain. Maya seems to have developed her own system of document authentication.",
+      "next": "v2_cafe_a_03"
+    },
+    "v2_cafe_a_03": {
+      "bg": "maya",
+      "speaker": "You",
+      "text": "You could submit this. Not as a claim about railway contracts, obviously, but as evidence of what the place actually does. There are dates, amounts, and names of organizations. Somebody could check whether these events really happened.",
+      "next": "v2_cafe_a_04"
+    },
+    "v2_cafe_a_04": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "That's the part I keep putting off. If I send it, someone will ask whether I made a profit on the emergency meals. I didn't, but I also don't want to turn into the woman who spends six months arguing about the price of a sandwich.",
+      "next": "v2_cafe_a_05"
+    },
+    "v2_cafe_a_05": {
+      "bg": "maya",
+      "speaker": "Narrator",
+      "text": "A receipt falls out of the folder. The date is the night of the worst storm in my childhood. It lists forty cups of tea, a borrowed generator, and an amount marked paid by the town emergency committee. The signature belongs to the same council clerk Iris mentioned.",
+      "next": "v2_cafe_a_06"
+    },
+    "v2_cafe_a_06": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "Your dad fixed the generator that night. He refused payment because my mother had made him two sandwiches. She was furious. She said that was not a sensible basis for a business relationship. Then she made him a third sandwich.",
+      "next": "v2_cafe_a_07"
+    },
+    "v2_cafe_a_07": {
+      "bg": "maya",
+      "speaker": "You",
+      "text": "I remember that storm. He told me he had gone to check a fuse. I waited up with a flashlight until he came home. I didn't know he'd spent the whole night here. It's strange discovering someone had a life outside the version you knew.",
+      "next": "v2_cafe_a_08"
+    },
+    "v2_cafe_a_08": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "We all did. I wanted to tell you that when you left, but I was twenty-four and very good at pretending not to care. Nowadays I try to say what I mean, although it occasionally takes me three coffees to get there.",
+      "next": "v2_cafe_decision"
+    },
+    "v2_cafe_decision": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "These receipts are mine to share. The volunteer roster isn't. We could make a redacted copy and get a statement from the emergency committee, or put the folder away and talk like normal people for once.",
+      "choice": [
+        {
+          "text": "Help prepare the records without sharing private names.",
+          "next": "v2_cafe_evidence_01",
+          "effects": {
+            "evidence": 1
+          }
+        },
+        {
+          "text": "Leave the paperwork for now and listen to her.",
+          "next": "v2_cafe_private_01",
+          "effects": {}
+        }
+      ]
+    },
+    "v2_cafe_evidence_01": {
+      "bg": "maya",
+      "speaker": "Narrator",
+      "text": "We separate the invoices from the volunteer roster. Maya calls the committee chair, who agrees to confirm the dates in writing. We make a clean copy with personal details removed. It is less impressive-looking than the original folder, but much more useful.",
+      "next": "v2_cafe_evidence_02"
+    },
+    "v2_cafe_evidence_02": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "Thanks. I like that you asked before touching the folder. People come in here and tell me what I should do with my own business all the time. It's nice to be helped without being managed.",
+      "next": "v2_middle_01"
+    },
+    "v2_cafe_private_01": {
+      "bg": "maya",
+      "speaker": "Narrator",
+      "text": "I close the folder and ask how she has been sleeping. At first she laughs. Then she tells me about the nights she stays after closing, doing sums that never quite add up. She admits she has been afraid to ask for help because asking might make the situation real.",
+      "next": "v2_cafe_private_02"
+    },
+    "v2_cafe_private_02": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "I suppose this is what I needed more than a spreadsheet. Don't worry, I'm not giving up on the records. I just want to remember that there is a person attached to the café.",
+      "next": "v2_middle_01"
+    },
+    "v2_middle_01": {
+      "bg": "signal",
+      "speaker": "Narrator",
+      "text": "At ten fifteen Owen takes us into the signal office, where the old brass levers are now ornamental and the current control equipment hums behind a locked panel. He shows us a desk that has not moved since my father worked here. A small tin of screws sits exactly where I remember it.",
+      "next": "v2_middle_02"
+    },
+    "v2_middle_02": {
+      "bg": "owen",
+      "speaker": "Owen",
+      "text": "Your father always said a good repair should make the next person's job easier. He wrote down what he did, why he did it, and what he hadn't checked. Infuriating habit when you were trying to finish a shift, but I miss it every time I open a maintenance file.",
+      "next": "v2_middle_03"
+    },
+    "v2_middle_03": {
+      "bg": "owen",
+      "speaker": "You",
+      "text": "Did he leave anything for me? I have the key to his workshop, but the solicitor's inventory mentioned a station box. I was going to collect it and get straight back on the train. That feels like an absurdly small plan now.",
+      "next": "v2_middle_04"
+    },
+    "v2_middle_04": {
+      "bg": "owen",
+      "speaker": "Owen",
+      "text": "There is a box. I kept it in the cupboard because the workshop roof was leaking. I should have written to you sooner. I kept thinking that the right time would turn up, and then another winter went by. I'm sorry.",
+      "next": "v2_middle_05"
+    },
+    "v2_middle_05": {
+      "bg": "signal",
+      "speaker": "Narrator",
+      "text": "He sets a battered biscuit tin on the desk. Inside are a pocket watch, a brass key, a pair of reading glasses, and several letters sealed with tape. The lid carries a pencil mark: Bellweather, east cupboard. Nothing about railway agreements or hidden treasures.",
+      "next": "v2_middle_06"
+    },
+    "v2_middle_06": {
       "bg": "letter",
       "speaker": "Narrator",
-      "text": "Inside is a sketch of a tiny house beneath a sky full of stars. Two cups sit on the windowsill. Underneath, she has written: Somewhere, someday.",
-      "next": "ss_open2"
+      "text": "The top letter is addressed to me. My father writes that he never expected me to stay in town simply because he had stayed. He wanted me to have a life that belonged to me. He also wanted me to know that leaving and caring were not opposites.",
+      "next": "v2_middle_07"
     },
-    "ss_open2": {
-      "bg": "cafe",
-      "speaker": "You",
-      "text": "I thought silence would protect us. Maybe it only made us strangers.",
-      "next": "ss_11"
-    },
-    "ss_sealed": {
-      "bg": "cafe",
-      "speaker": "You",
-      "text": "I'd rather hear what you have to say than read what you were afraid to say.",
-      "next": "ss_sealed2"
-    },
-    "ss_sealed2": {
-      "bg": "cafe",
-      "speaker": "Elena",
-      "text": "I want to try. Not because of the past, but because of what we might still become.",
-      "next": "ss_11"
-    },
-    "ss_11": {
-      "bg": "cafe",
+    "v2_middle_07": {
+      "bg": "letter",
       "speaker": "Narrator",
-      "text": "The café owner switches off the light above the counter. A distant bell announces that the last train is nearly ready.",
-      "next": "ss_12"
+      "text": "The second letter is an inventory of the station's old public files. Beside an entry for the 1987 shelter agreement, he has written: duplicate to town clerk; original in blue folder; moved during flood. Ask Owen. I show the entry to the others.",
+      "next": "v2_middle_08"
     },
-    "ss_12": {
-      "bg": "cafe",
+    "v2_middle_08": {
+      "bg": "owen",
+      "speaker": "Owen",
+      "text": "The blue folder. Of course. We moved the paper records from the east cupboard when the pipes burst. Some went to the archive, some to the station committee. The signed contract was supposed to go with the council files. We should check the transfer log.",
+      "next": "v2_middle_09"
+    },
+    "v2_middle_09": {
+      "bg": "signal",
+      "speaker": "Iris",
+      "text": "We have a lead, not a solution. The transfer log could tell us whether the original ever reached the council. If it didn't, an authenticated duplicate might still be useful. We must be careful not to present an unsigned draft as the agreement.",
+      "next": "v2_middle_10"
+    },
+    "v2_middle_10": {
+      "bg": "signal",
       "speaker": "Elena",
-      "text": "I won't ask you to abandon your life. I also won't pretend I don't wish you were part of mine.",
-      "next": "ss_13"
+      "text": "I'm glad you found the letter. Your father was the person who taught me how to solder without burning a hole through a circuit board. He also told me to apply for the observatory job. He said the sky wouldn't come any closer if I kept waiting.",
+      "next": "v2_second"
     },
-    "ss_13": {
-      "bg": "cafe",
-      "speaker": "You",
-      "text": "Then maybe the question isn't whether the distance is too far. It's whether we are willing to cross it.",
-      "next": "ss_14"
-    },
-    "ss_14": {
-      "bg": "station",
-      "speaker": "Narrator",
-      "text": "We walk onto the platform. The rain has softened to a mist. Her train waits beneath the amber lights.",
-      "next": "ss_15"
-    },
-    "ss_15": {
-      "bg": "station",
-      "speaker": "Elena",
-      "text": "What should we do?",
+    "v2_second": {
+      "bg": "owen",
+      "speaker": "Owen",
+      "text": "I have fifteen minutes before the next service report. I can check the transfer log with you, or I can tell you what I remember about the storm and give you some time with your father's things. Either way, no poking around the equipment.",
       "choice": [
         {
-          "text": "Ask her to build a future together.",
-          "next": "ss_branch"
+          "text": "Check the transfer log for the signed agreement.",
+          "next": "v2_log_01",
+          "effects": {
+            "evidence": 1
+          }
         },
         {
-          "text": "Promise to stay in touch, without rushing.",
-          "next": "ss_friend"
-        },
-        {
-          "text": "Let her go, with gratitude.",
-          "next": "ss_goodbye"
+          "text": "Ask Owen about your father's last winter here.",
+          "next": "v2_memory_01",
+          "effects": {}
         }
       ]
     },
-    "ss_branch": {
+    "v2_log_01": {
+      "bg": "signal",
+      "speaker": "Narrator",
+      "text": "Owen produces a paper transfer register and an inventory sheet bearing the town clerk's signature. The entry records delivery of the original blue folder to the council's disaster-preparedness committee. Iris calls the committee secretary and reads out the reference.",
+      "next": "v2_log_02"
+    },
+    "v2_log_02": {
+      "bg": "signal",
+      "speaker": "Iris",
+      "text": "They found it. A scanned copy is in their records, filed under emergency planning instead of transport. It has the signed attachment. They will send an authenticated copy directly to the review clerk if we provide the reference and permission from the committee chair.",
+      "next": "v2_log_03"
+    },
+    "v2_log_03": {
+      "bg": "owen",
+      "speaker": "Owen",
+      "text": "Your father's note didn't save the station by itself. It helped us find the right record. That's a much better story, if you ask me. People can repeat it without having to pretend that one man knew every answer.",
+      "next": "v2_log_04"
+    },
+    "v2_log_04": {
+      "bg": "signal",
+      "speaker": "Narrator",
+      "text": "We write a short chronology and put the records in order. The review still has to consider costs and safety, but the missing document is no longer missing. For the first time tonight, the word closure begins to feel like a decision rather than a sentence.",
+      "next": "v2_shared_01"
+    },
+    "v2_memory_01": {
+      "bg": "owen",
+      "speaker": "Owen",
+      "text": "He was worried about you, you know. Not because you left, but because you stopped calling. He'd have been delighted to hear about your city life, even the ordinary bits. He said he didn't want you thinking every conversation had to begin with an apology.",
+      "next": "v2_memory_02"
+    },
+    "v2_memory_02": {
+      "bg": "signal",
+      "speaker": "Narrator",
+      "text": "I tell Owen about the job I took, the flat with the terrible heating, and the weekend I spent trying to assemble a bookshelf with the wrong screwdriver. He laughs in precisely the way my father used to laugh when I made a mess of something.",
+      "next": "v2_memory_03"
+    },
+    "v2_memory_03": {
+      "bg": "owen",
+      "speaker": "Owen",
+      "text": "There you go. That's the kind of story he would have loved. As for the station, Iris and the council can keep looking tomorrow. We may not make the deadline, but a missed deadline isn't a reason to invent evidence we don't have.",
+      "next": "v2_memory_04"
+    },
+    "v2_memory_04": {
+      "bg": "signal",
+      "speaker": "Narrator",
+      "text": "He gives me the biscuit tin and a copy of the public file index. I feel lighter, although the box is heavier than I expected. Some things deserve to be carried even when they cannot fix the world.",
+      "next": "v2_shared_01"
+    },
+    "v2_shared_01": {
+      "bg": "pier",
+      "speaker": "Narrator",
+      "text": "At ten thirty-five the rain eases. We step onto the pier beside the station. Beyond the railing the fishing boats swing against their ropes. The clouds have opened just enough to reveal a single star. For a moment, nobody is discussing files or deadlines.",
+      "next": "v2_shared_02"
+    },
+    "v2_shared_02": {
+      "bg": "pier",
+      "speaker": "Maya",
+      "text": "I'm going back to the café. If anyone wants to help stack the chairs, I promise to provide exactly one questionable joke and a slice of cake. It's the least glamorous offer anyone will make tonight, but probably the most reliable.",
+      "next": "v2_shared_03"
+    },
+    "v2_shared_03": {
+      "bg": "pier",
+      "speaker": "Iris",
+      "text": "I'll be in the archive. I've got to decide what goes into the review and what stays out. The documents won't become less complicated because the clock is running. If you come along, I could use another pair of eyes, not another person telling me to hurry.",
+      "next": "v2_shared_04"
+    },
+    "v2_shared_04": {
+      "bg": "pier",
+      "speaker": "Elena",
+      "text": "I was hoping we could have a few minutes alone before I leave. Not to ask you to come with me, necessarily. I have been imagining this conversation for years, and I think the real one deserves a chance to be different.",
+      "next": "v2_shared_05"
+    },
+    "v2_shared_05": {
+      "bg": "pier",
+      "speaker": "Narrator",
+      "text": "I look at the three of them. Four years ago, I made all my decisions by avoiding conversations. Tonight I cannot be in three places at once. I can, however, choose where to give my attention instead of letting the clock make the choice for me.",
+      "next": "v2_route"
+    },
+    "v2_route": {
+      "bg": "pier",
+      "speaker": "You",
+      "text": "The review closes at eleven, and the last train leaves at eleven forty. There is enough time for one honest conversation. Who do I want to spend it with?",
+      "choice": [
+        {
+          "text": "Elena — find out what the letter means.",
+          "next": "v2_elena_01",
+          "effects": {}
+        },
+        {
+          "text": "Maya — help her decide what happens to the café.",
+          "next": "v2_maya_01",
+          "effects": {}
+        },
+        {
+          "text": "Iris — finish the investigation with her.",
+          "next": "v2_iris_01",
+          "effects": {}
+        }
+      ]
+    },
+    "v2_elena_01": {
+      "bg": "cafe",
+      "speaker": "Narrator",
+      "text": "Elena chooses the table nearest the window. The café is almost empty now, and the lights of an arriving train slide across the ceiling. She turns the envelope over twice before handing it to me. Her fingers are cold from standing outside.",
+      "next": "v2_elena_02"
+    },
+    "v2_elena_02": {
+      "bg": "cafe",
+      "speaker": "Elena",
+      "text": "This isn't a confession written by a very dramatic teenager. I promise. Or at least I hope it isn't. I started writing after your father died, and I kept changing the ending because I couldn't decide whether I was writing to you or to the person I remembered.",
+      "next": "v2_elena_03"
+    },
+    "v2_elena_03": {
+      "bg": "cafe",
+      "speaker": "Narrator",
+      "text": "Inside is a drawing of a small house under an impossible number of stars. Two cups sit on the windowsill. Beneath the sketch she has written, 'Somewhere, someday, if we both want it.' The paper has been folded so often that its edges have softened.",
+      "next": "v2_elena_04"
+    },
+    "v2_elena_04": {
+      "bg": "cafe",
+      "speaker": "You",
+      "text": "You drew this when we were together? I remember the little house. We used to make up stories about where we'd live when we were older. I think mine had a room exclusively for books, and yours had a telescope on the roof.",
+      "next": "v2_elena_05"
+    },
+    "v2_elena_05": {
+      "bg": "cafe",
+      "speaker": "Elena",
+      "text": "I drew a new version last winter. The first one was full of assumptions: we'd have the same jobs, the same friends, the same town. The new one doesn't specify a location. I think that might be the first sensible improvement I have ever made to a drawing.",
+      "next": "v2_elena_06"
+    },
+    "v2_elena_06": {
+      "bg": "cafe",
+      "speaker": "Narrator",
+      "text": "She tells me about the observatory: the long winter nights, the awkward maintenance shifts, the small team that keeps instruments alive in temperatures that make ordinary tools brittle. As she talks, her voice changes. It becomes faster, brighter, less careful.",
+      "next": "v2_elena_07"
+    },
+    "v2_elena_07": {
+      "bg": "cafe",
+      "speaker": "Elena",
+      "text": "I want that job. I wanted to say it without apologizing. I also wanted to see you, and I didn't want those two things to become a negotiation where one of us wins and the other spends the next five years being quietly resentful.",
+      "next": "v2_elena_08"
+    },
+    "v2_elena_08": {
+      "bg": "cafe",
+      "speaker": "You",
+      "text": "When I left, I thought I was doing something brave. I had a new job, and everyone told me I'd be wasting my chance if I stayed. What I didn't do was ask what you wanted. I assumed that the conversation would make leaving harder.",
+      "next": "v2_elena_09"
+    },
+    "v2_elena_09": {
+      "bg": "cafe",
+      "speaker": "Elena",
+      "text": "It did make it harder. The absence of a conversation, I mean. I spent months trying to work out what I'd done wrong. Then I realized you had made a decision without me and left me to invent the explanation. I don't want to do that again.",
+      "next": "v2_elena_10"
+    },
+    "v2_elena_10": {
+      "bg": "pier",
+      "speaker": "Narrator",
+      "text": "We walk outside, where the sea wind is cold enough to make us both laugh at the idea of standing there for very long. Elena points to the lights of a distant town. She says they look like stars that have fallen into the water.",
+      "next": "v2_elena_11"
+    },
+    "v2_elena_11": {
+      "bg": "pier",
+      "speaker": "You",
+      "text": "I don't know what my next year looks like. I can offer visits, calls, and a very honest conversation about money and time. I can't offer an instant move or a promise that we'll never disagree. I think the old version of me would have offered the impossible.",
+      "next": "v2_elena_12"
+    },
+    "v2_elena_12": {
+      "bg": "pier",
+      "speaker": "Elena",
+      "text": "The impossible would have been romantic for about a week. Then I'd have had to find you an apartment near the observatory, explain why the supermarket closes early, and watch you pretend not to hate it. I like this version of the conversation better.",
+      "next": "v2_elena_13"
+    },
+    "v2_elena_13": {
+      "bg": "pier",
+      "speaker": "Narrator",
+      "text": "She reaches for the star pendant. She tells me she kept it because it belonged to a good day, not because she was waiting for me to return. I finally understand that the past can be meaningful without being an instruction about the future.",
+      "next": "v2_elena_14"
+    },
+    "v2_elena_14": {
+      "bg": "pier",
+      "speaker": "Elena",
+      "text": "So, here is the part I have to ask. Do you want to see whether the people we've become could build something together? Or are we here because the memory of who we were is easier to love than the reality?",
+      "next": "v2_elena_choice"
+    },
+    "v2_elena_choice": {
+      "bg": "pier",
+      "speaker": "You",
+      "text": "I look at the letter again. There are no promises written on it except the condition that both of us want the same thing. I need to answer that condition, not the memory.",
+      "choice": [
+        {
+          "text": "Make a realistic plan to try a relationship.",
+          "next": "v2_elena_yes_01",
+          "effects": {
+            "bond_elena": 1
+          }
+        },
+        {
+          "text": "Be honest: let the past remain a good memory.",
+          "next": "v2_elena_no_01",
+          "effects": {}
+        }
+      ]
+    },
+    "v2_elena_yes_01": {
+      "bg": "pier",
+      "speaker": "You",
+      "text": "Let's try. I'll come up when you have a weekend free, and we can call on Sundays until then. If one of us needs something different, we'll say it rather than treating silence as kindness. I don't want you to give up the mountain.",
+      "next": "v2_elena_yes_02"
+    },
+    "v2_elena_yes_02": {
+      "bg": "pier",
+      "speaker": "Elena",
+      "text": "Sunday calls, then. And the first visit is conditional on you owning boots that are rated for actual winter. I have seen your approach to winter footwear. The observatory cannot be held responsible for rescuing your toes.",
+      "next": "v2_elena_yes_03"
+    },
+    "v2_elena_yes_03": {
+      "bg": "pier",
+      "speaker": "Narrator",
+      "text": "We agree on the first weekend in February. It is a small decision, practically boring compared with the promises we used to make. Yet the date in my calendar feels more real than any picture of a house beneath the stars.",
+      "next": "v2_final_01"
+    },
+    "v2_elena_no_01": {
+      "bg": "pier",
+      "speaker": "You",
+      "text": "I care about you. I think I always will. But I can't promise a future I don't genuinely want, and I don't want to confuse the pleasure of seeing you with a reason to change both our lives. You deserve an answer you can trust.",
+      "next": "v2_elena_no_02"
+    },
+    "v2_elena_no_02": {
+      "bg": "pier",
+      "speaker": "Elena",
+      "text": "That hurts a little. It also makes sense. Thank you for saying it plainly. I would rather have a good memory and an honest goodbye than another four years of wondering what someone was trying not to say.",
+      "next": "v2_elena_no_03"
+    },
+    "v2_elena_no_03": {
+      "bg": "pier",
+      "speaker": "Narrator",
+      "text": "We stand together until the wind drives us back inside. She puts the drawing in her bag, then offers to send me a photograph of the view from the observatory. I tell her I'd like that. The conversation ends without needing to erase itself.",
+      "next": "v2_final_01"
+    },
+    "v2_maya_01": {
+      "bg": "maya",
+      "speaker": "Narrator",
+      "text": "Maya has already stacked half the chairs when I come in. She hands me a dish towel and points at a table. There is no ceremonial discussion about our feelings. For a while, we move around the room as if the four years between our visits were a long lunch break.",
+      "next": "v2_maya_02"
+    },
+    "v2_maya_02": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "I used to think I'd be running a restaurant by now. Something with a menu that changes every week and a very expensive sign. Instead I have a café with a broken freezer and a town that thinks I am the unofficial emergency contact for anyone who has misplaced their keys.",
+      "next": "v2_maya_03"
+    },
+    "v2_maya_03": {
+      "bg": "maya",
+      "speaker": "You",
+      "text": "Is the café what you actually want? I don't mean whether the people need it. I mean whether you want to be here, doing this, even if the station stays open and your mother would be proud and nobody had an opinion about your future.",
+      "next": "v2_maya_04"
+    },
+    "v2_maya_04": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "That's a rude question. An excellent question, but rude. I don't think anybody has asked it that way. Most people say, 'You can't let the place close,' which is an instruction disguised as encouragement. They mean well. It still makes me want to hide under the counter.",
+      "next": "v2_maya_05"
+    },
+    "v2_maya_05": {
+      "bg": "maya",
+      "speaker": "Narrator",
+      "text": "She opens a notebook containing rent estimates, food costs, and a photograph of a tiny bakery in another town. She has been offered the chance to share a kitchen there. She could keep the café open on reduced hours, or close it and take the bakery job full time.",
+      "next": "v2_maya_06"
+    },
+    "v2_maya_06": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "The council review might buy us a few months. It won't magically pay my bills. If I stay, I need a plan that doesn't depend on selling more coffee to the same twelve people. If I leave, I need to stop feeling as if I'm betraying my mother.",
+      "next": "v2_maya_07"
+    },
+    "v2_maya_07": {
+      "bg": "maya",
+      "speaker": "You",
+      "text": "Your mother ran a café because it was the life she chose. She wouldn't have wanted the building to make every choice for you. At least, that's how I remember her. She once told me I was allowed to leave the table before finishing a bad pie.",
+      "next": "v2_maya_08"
+    },
+    "v2_maya_08": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "That was because you were being polite about the burnt crust. She knew. She also knew you liked me, incidentally. She used to tell me to stop finding reasons to give you free pastries. I told her it was an investment in customer loyalty.",
+      "next": "v2_maya_09"
+    },
+    "v2_maya_09": {
+      "bg": "maya",
+      "speaker": "Narrator",
+      "text": "For the first time tonight, I remember the small things that made me want to visit the café before I left: the way Maya invented nicknames for regulars, the way she never let a sad customer pay for a second cup, and the fact that she always remembered my order.",
+      "next": "v2_maya_10"
+    },
+    "v2_maya_10": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "When you disappeared, I told myself I was angry about the pastries. That was a useful lie. I didn't want to admit I was disappointed that you never asked me whether I wanted to be part of whatever you were doing next.",
+      "next": "v2_maya_11"
+    },
+    "v2_maya_11": {
+      "bg": "maya",
+      "speaker": "You",
+      "text": "I would like to know you now, not just the version of you who used to give me coffee. I am also aware that I have arrived in the middle of a crisis. I don't want an invitation to dinner to sound like an offer to solve your business.",
+      "next": "v2_maya_12"
+    },
+    "v2_maya_12": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "Good. My business is not an elaborate dating puzzle. I need to figure it out myself, with advice when I ask for it. You can start with something easier: tell me about the worst meal you have cooked since leaving Bellweather.",
+      "next": "v2_maya_13"
+    },
+    "v2_maya_13": {
+      "bg": "maya",
+      "speaker": "Narrator",
+      "text": "I tell her about an omelette that somehow turned into soup. She laughs until she has to put the towel down. By the time we finish cleaning, the café has stopped feeling like a monument and started feeling like a room where two people might have another evening.",
+      "next": "v2_maya_14"
+    },
+    "v2_maya_14": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "I could meet you halfway between here and the city next weekend. If you want. But I need to know that you're asking me, not the café, not my mother, and not the comforting idea that everything will be exactly the same as it was.",
+      "next": "v2_maya_choice"
+    },
+    "v2_maya_choice": {
+      "bg": "maya",
+      "speaker": "You",
+      "text": "She waits for my answer with the same expression she wears when a customer is deciding between two pieces of cake. I know the answer won't determine whether the café succeeds. It will determine whether we give each other a chance.",
+      "choice": [
+        {
+          "text": "Ask Maya out and respect her independent plans.",
+          "next": "v2_maya_yes_01",
+          "effects": {
+            "bond_maya": 1
+          }
+        },
+        {
+          "text": "Offer friendship, without a romantic promise.",
+          "next": "v2_maya_no_01",
+          "effects": {}
+        }
+      ]
+    },
+    "v2_maya_yes_01": {
+      "bg": "maya",
+      "speaker": "You",
+      "text": "Next Saturday. Somewhere with a kitchen neither of us has to clean. You can tell me about the bakery, and I'll try not to give unsolicited business advice. And if you decide to leave Bellweather, I will still want to see you.",
+      "next": "v2_maya_yes_02"
+    },
+    "v2_maya_yes_02": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "A date with no financial projections. Extraordinary. I accept. But if you order the cheapest thing on the menu because you're nervous, I'm going to order the most expensive dessert and make you share it.",
+      "next": "v2_maya_yes_03"
+    },
+    "v2_maya_yes_03": {
+      "bg": "maya",
+      "speaker": "Narrator",
+      "text": "She writes the date on the back of a clean receipt. It is not a contract, and nothing about the café is settled. I fold the receipt carefully anyway. For once, a plan doesn't have to fix everything to be worth making.",
+      "next": "v2_final_01"
+    },
+    "v2_maya_no_01": {
+      "bg": "maya",
+      "speaker": "You",
+      "text": "I would like to stay in touch, and I would like you to feel free to tell me about the bakery without wondering if I'm waiting for something in return. I don't think a date is the right answer tonight.",
+      "next": "v2_maya_no_02"
+    },
+    "v2_maya_no_02": {
+      "bg": "maya",
+      "speaker": "Maya",
+      "text": "Fair. I am capable of surviving a sincere answer. Although I'm definitely charging you for your next pastry. I think friendship is a perfectly good thing to rescue from four years of terrible communication.",
+      "next": "v2_maya_no_03"
+    },
+    "v2_maya_no_03": {
+      "bg": "maya",
+      "speaker": "Narrator",
+      "text": "We finish the chairs and make a list of people she can ask for practical advice about the lease. She keeps the list. I keep the promise to call. Neither one has to stand in for the other.",
+      "next": "v2_final_01"
+    },
+    "v2_iris_01": {
+      "bg": "archive",
+      "speaker": "Narrator",
+      "text": "Iris is at the long table when I arrive, surrounded by documents arranged in neat rows. She has made a list with three headings: What we know, what we don't know, and what we need to ask. The third heading has the most entries.",
+      "next": "v2_iris_02"
+    },
+    "v2_iris_02": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "I have a draft for the review. The temptation is to write that the station must be saved because the reported clause says so. But a shelter obligation, if verified, would not guarantee indefinite railway service. We need to establish exactly what the evidence supports.",
+      "next": "v2_iris_03"
+    },
+    "v2_iris_03": {
+      "bg": "archive",
+      "speaker": "You",
+      "text": "So the best outcome tonight is not necessarily a decision to keep the station open. It might be a decision to examine alternatives properly, instead of assuming the building has no other use. That sounds less dramatic than the posters outside.",
+      "next": "v2_iris_04"
+    },
+    "v2_iris_04": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "Exactly. I'm not very good at dramatic posters. The last one I made had a footnote. The committee chair said a footnote was not a persuasive design element. I said it was a persuasive design element if you wanted someone to believe the poster.",
+      "next": "v2_iris_05"
+    },
+    "v2_iris_05": {
+      "bg": "iris",
+      "speaker": "Narrator",
+      "text": "She tells me that she came to Bellweather six months ago after leaving a university research position. She had spent three years studying an industrial archive that a private buyer eventually dispersed. The experience left her tired of writing about things nobody was prepared to preserve.",
+      "next": "v2_iris_06"
+    },
+    "v2_iris_06": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "People here assume I grew up wanting to save railway stations. I grew up wanting to draw comic books. I ended up working with records because I liked finding stories that hadn't been told. The job is less different from drawing than people think.",
+      "next": "v2_iris_07"
+    },
+    "v2_iris_07": {
+      "bg": "archive",
+      "speaker": "You",
+      "text": "My father never described himself as someone preserving anything. He just fixed what was in front of him. I think I spent a long time dismissing that because it didn't sound ambitious. Now I'm looking at his notes and realizing how much of his work I never understood.",
+      "next": "v2_iris_08"
+    },
+    "v2_iris_08": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "You don't have to turn him into a hero to appreciate him. The maintenance records include mistakes, disagreements, and repairs that didn't work. That's one reason I like them. A real person emerges when you stop editing out all the inconvenient parts.",
+      "next": "v2_iris_09"
+    },
+    "v2_iris_09": {
+      "bg": "archive",
+      "speaker": "Narrator",
+      "text": "We spend several minutes reading the submission aloud. Wherever a sentence claims too much, we replace it with something more precise. When the facts run out, we put a question mark in the margin rather than inventing a conclusion. Iris looks visibly relieved.",
+      "next": "v2_iris_10"
+    },
+    "v2_iris_10": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "I should warn you that I do this in ordinary conversations too. My friends have banned me from making dinner plans using a numbered list of assumptions. I once sent someone an annotated map of the walk to a restaurant. It was, in my defense, an unusually confusing neighborhood.",
+      "next": "v2_iris_11"
+    },
+    "v2_iris_11": {
+      "bg": "iris",
+      "speaker": "You",
+      "text": "I once wrote a two-page guide for visiting my flat because the entrance was impossible to find. The person I sent it to took a taxi anyway. I think we may be the wrong people to criticize each other about annotated maps.",
+      "next": "v2_iris_12"
+    },
+    "v2_iris_12": {
+      "bg": "iris",
+      "speaker": "Narrator",
+      "text": "She smiles, and the serious expression she wears while reading records disappears. We talk about places we would like to visit when nobody is chasing a deadline. She mentions a bookshop in the next town, with a café on the upper floor and a view of the harbour.",
+      "next": "v2_iris_13"
+    },
+    "v2_iris_13": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "I'd like to see you there sometime. Not to discuss the station, unless we both choose to. I know this is an odd evening to ask. It's just that I've been so busy trying to save things lately that I haven't made much room for anything new.",
+      "next": "v2_iris_14"
+    },
+    "v2_iris_14": {
+      "bg": "archive",
+      "speaker": "Narrator",
+      "text": "I close the notebook. I had expected the evening to be about recovering my father's past, but Iris has reminded me that research can also make space for the future. The question now is whether I want to meet her again outside the archive.",
+      "next": "v2_iris_choice"
+    },
+    "v2_iris_choice": {
+      "bg": "iris",
+      "speaker": "You",
+      "text": "The invitation is refreshingly uncomplicated. A bookshop, coffee, no deadline. I can accept because I want to, or keep the connection as a friendship without pretending it will become something else.",
+      "choice": [
+        {
+          "text": "Accept a date at the bookshop.",
+          "next": "v2_iris_yes_01",
+          "effects": {
+            "bond_iris": 1
+          }
+        },
+        {
+          "text": "Keep in touch as friends and research partners.",
+          "next": "v2_iris_no_01",
+          "effects": {}
+        }
+      ]
+    },
+    "v2_iris_yes_01": {
+      "bg": "iris",
+      "speaker": "You",
+      "text": "I'd like that. And for our first meeting, no footnotes, no spreadsheets, and no discussion of the railway agreement unless you bring it up. I reserve the right to annotate the map if the restaurant entrance is genuinely confusing.",
+      "next": "v2_iris_yes_02"
+    },
+    "v2_iris_yes_02": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "Those terms seem reasonable. I will send a time and the name of the bookshop, not a formal invitation with supporting references. Although I may have to fight the urge. You have been warned.",
+      "next": "v2_iris_yes_03"
+    },
+    "v2_iris_yes_03": {
+      "bg": "archive",
+      "speaker": "Narrator",
+      "text": "She writes her number on a blank card and hands it to me. The card contains no reference number, no archival location and no instruction about who must be consulted. It is simply a way to find her again.",
+      "next": "v2_final_01"
+    },
+    "v2_iris_no_01": {
+      "bg": "iris",
+      "speaker": "You",
+      "text": "I'd be glad to help with the archive again, and I'd like to stay friends. I don't want to agree to a date just because tonight has been meaningful. I think it's better to say what I can offer honestly.",
+      "next": "v2_iris_no_02"
+    },
+    "v2_iris_no_02": {
+      "bg": "iris",
+      "speaker": "Iris",
+      "text": "Then friendship it is. Thank you for being clear. And you are still welcome at the bookshop. I refuse to treat good coffee and a well-stocked history section as exclusive romantic privileges.",
+      "next": "v2_iris_no_03"
+    },
+    "v2_iris_no_03": {
+      "bg": "archive",
+      "speaker": "Narrator",
+      "text": "We finish the notes and leave them in the correct folder. Iris gives me a copy of the public research index. I find myself looking forward to returning, without needing to know in advance what that return is supposed to mean.",
+      "next": "v2_final_01"
+    },
+    "v2_final_01": {
+      "bg": "station",
+      "speaker": "Narrator",
+      "text": "At ten fifty-five, we meet Owen beside the ticket office. The review portal will close in five minutes. Iris has prepared a short submission, but we have a decision to make about how strongly to ask the council to reconsider.",
+      "next": "v2_final_02"
+    },
+    "v2_final_02": {
+      "bg": "owen",
+      "speaker": "Owen",
+      "text": "Whatever happens, trains have to remain safe and the building has to meet the rules. Nobody is asking to change that. If there is a way to preserve the waiting room or the café without compromising the railway, the council ought to consider it properly.",
+      "next": "v2_final_03"
+    },
+    "v2_final_03": {
+      "bg": "station",
+      "speaker": "Narrator",
+      "text": "I look at my father's letter. I cannot guarantee the station's future, and I cannot purchase a happy ending by making a claim the documents do not support. But I can decide how much of myself to offer to the next chapter of this town's story.",
+      "next": "v2_final_choice"
+    },
+    "v2_final_choice": {
+      "bg": "station",
+      "speaker": "Iris",
+      "text": "We can submit the verified records and ask for a formal reconsideration, or leave a factual note for the next meeting and let the current review close. Neither choice guarantees a result. What would you prefer?",
+      "choice": [
+        {
+          "text": "Support the formal review using only verified evidence.",
+          "next": "v2_review_branch",
+          "effects": {
+            "community": 1
+          }
+        },
+        {
+          "text": "Leave a factual record for later and focus on tonight.",
+          "next": "v2_quiet_01",
+          "effects": {}
+        }
+      ]
+    },
+    "v2_review_branch": {
       "type": "branch",
       "branches": [
         {
-          "when": "trust >= 2",
-          "next": "ss_love"
+          "when": "evidence >= 2",
+          "next": "v2_review_good_01"
         }
       ],
-      "else": "ss_friend"
+      "else": "v2_review_limited_01"
     },
-    "ss_love": {
-      "bg": "station",
-      "speaker": "You",
-      "text": "Let's choose each other. Not tonight at any cost, but tomorrow, and the day after, with a plan we both believe in.",
-      "next": "ss_love2"
-    },
-    "ss_love2": {
-      "bg": "station",
-      "speaker": "Elena",
-      "text": "Then visit me when the snow melts. I'll show you the stars from the ridge.",
-      "next": "ss_love3"
-    },
-    "ss_love3": {
-      "bg": "dawn",
+    "v2_review_good_01": {
+      "bg": "signal",
       "speaker": "Narrator",
-      "text": "Three months later, I step off another train. The sky is gold. Elena is waiting on the platform, wearing the same silver star.",
-      "next": "ss_love4"
+      "text": "Iris submits the authenticated agreement, its supporting record, and a request to examine alternatives. The clerk acknowledges receipt before the deadline. A preliminary response says the disposal of waiting-room assets may be paused pending a public meeting; a written decision will follow.",
+      "next": "v2_review_good_02"
     },
-    "ss_love4": {
-      "bg": "dawn",
-      "speaker": "Elena",
-      "text": "You really came all this way just to see me?",
-      "next": "ss_love5"
+    "v2_review_good_02": {
+      "bg": "owen",
+      "speaker": "Owen",
+      "text": "A possible pause isn't a victory parade. There are inspections and budget decisions ahead. But now the people who use the station can actually make their case. I think your father would have liked the fact that we did it with proper records.",
+      "next": "v2_review_good_03"
     },
-    "ss_love5": {
-      "bg": "dawn",
-      "speaker": "You",
-      "text": "Some promises are worth the distance.",
-      "next": "ss_end_love"
-    },
-    "ss_end_love": {
-      "type": "ending",
-      "title": "Starlight Signal",
-      "subtitle": "A future chosen together, one journey at a time.",
-      "route": "Together",
-      "unlock": "ss_together"
-    },
-    "ss_friend": {
+    "v2_review_good_03": {
       "bg": "station",
-      "speaker": "You",
-      "text": "We don't need to decide everything tonight. Let's call on Sunday. No grand promises, just a beginning.",
-      "next": "ss_friend2"
-    },
-    "ss_friend2": {
-      "bg": "station",
-      "speaker": "Elena",
-      "text": "Sunday. I can do Sunday. And I expect a detailed report on your umbrella situation.",
-      "next": "ss_friend3"
-    },
-    "ss_friend3": {
-      "bg": "dawn",
       "speaker": "Narrator",
-      "text": "By spring, the calls have become a familiar part of our weeks. We are learning to be close without demanding an answer.",
-      "next": "ss_end_friend"
+      "text": "The clerk's reply includes the date of a public meeting and an invitation to send proposals for a temporary community lease. It is a beginning, not a rescue. We read the message together before Owen reminds us that the last train is still scheduled to leave.",
+      "next": "v2_epilogue_branch"
     },
-    "ss_end_friend": {
-      "type": "ending",
-      "title": "Open Signal",
-      "subtitle": "The future remains unwritten, and that is enough.",
-      "route": "Hope",
-      "unlock": "ss_hope"
+    "v2_review_limited_01": {
+      "bg": "signal",
+      "speaker": "Narrator",
+      "text": "We submit what we can substantiate and identify the gaps. The review clerk acknowledges the material but says it is insufficient to pause the current plan. Iris is disappointed, yet refuses to rewrite the missing facts as certainties.",
+      "next": "v2_review_limited_02"
     },
-    "ss_goodbye": {
+    "v2_review_limited_02": {
+      "bg": "owen",
+      "speaker": "Owen",
+      "text": "That isn't the end of the matter. There will be a public meeting next month. We have a better index, some new leads, and people willing to do the work. The railway will change, but we don't have to throw away everything that made it matter.",
+      "next": "v2_review_limited_03"
+    },
+    "v2_review_limited_03": {
       "bg": "station",
-      "speaker": "You",
-      "text": "I think we both deserve to move forward. Thank you for asking me here. I will remember this night.",
-      "next": "ss_goodbye2"
+      "speaker": "Narrator",
+      "text": "I help Owen carry the duplicate records back to the cupboard. The notice on the station door remains. I have learned tonight that caring is not the same thing as getting what I want, and that a worthwhile effort can fail without becoming worthless.",
+      "next": "v2_epilogue_branch"
     },
-    "ss_goodbye2": {
+    "v2_quiet_01": {
       "bg": "station",
-      "speaker": "Elena",
-      "text": "I will too. Take the charm. It was yours before it was mine.",
-      "next": "ss_goodbye3"
+      "speaker": "Narrator",
+      "text": "Iris files the documents with the historical society and makes a note of the remaining questions. We agree that someone should bring them to the next public meeting. There is no last-minute announcement, just a sensible plan to keep the record available.",
+      "next": "v2_quiet_02"
     },
-    "ss_goodbye3": {
+    "v2_quiet_02": {
       "bg": "night",
       "speaker": "Narrator",
-      "text": "The train disappears. I close my hand around the little silver star, and watch the signal turn green. Some goodbyes make room for new beginnings.",
-      "next": "ss_end_goodbye"
+      "text": "The review deadline passes. Owen switches the waiting-room clock to the final timetable. Maya collects her apron, Elena checks her ticket, and Iris locks the archive. For a moment, the ordinary movement of people going home feels more important than the building itself.",
+      "next": "v2_epilogue_branch"
     },
-    "ss_end_goodbye": {
+    "v2_epilogue_branch": {
+      "type": "branch",
+      "branches": [
+        {
+          "when": "bond_elena >= 1",
+          "next": "v2_ep_elena_01"
+        },
+        {
+          "when": "bond_maya >= 1",
+          "next": "v2_ep_maya_01"
+        },
+        {
+          "when": "bond_iris >= 1",
+          "next": "v2_ep_iris_01"
+        },
+        {
+          "when": "evidence >= 2 && community >= 1",
+          "next": "v2_ep_community_01"
+        }
+      ],
+      "else": "v2_ep_solo_01"
+    },
+    "v2_ep_elena_01": {
+      "bg": "elena_north",
+      "speaker": "Narrator",
+      "text": "In February I step off a train in the north, wearing boots Elena approves of. She is waiting beside the platform with a thermos. The mountain is covered in snow, and the morning light makes the edges of the distant trees look almost transparent.",
+      "next": "v2_ep_elena_02"
+    },
+    "v2_ep_elena_02": {
+      "bg": "elena_north",
+      "speaker": "Elena",
+      "text": "You really came all this way just to see me? I know we agreed on the date, but somehow seeing you standing there is different from watching a little icon move across a map. Come on. I've got a terrible amount of coffee.",
+      "next": "v2_ep_elena_03"
+    },
+    "v2_ep_elena_03": {
+      "bg": "elena_north",
+      "speaker": "You",
+      "text": "Some promises are worth the distance. Now, before you show me the stars, I need you to know that I followed your boot recommendations exactly. I expect at least a certificate of participation.",
+      "next": "v2_ep_elena_04"
+    },
+    "v2_ep_elena_04": {
+      "bg": "elena_north",
+      "speaker": "Narrator",
+      "text": "She takes my hand. Neither of us knows whether the plan will work forever. We know that the next visit has already been discussed, and that the next difficult conversation will not have to wait four years. That is enough for today.",
+      "next": "v2_end_elena"
+    },
+    "v2_end_elena": {
       "type": "ending",
-      "title": "The Last Train",
-      "subtitle": "A kind goodbye, and a life that continues.",
-      "route": "Farewell",
-      "unlock": "ss_farewell"
+      "title": "A Sky We Share",
+      "subtitle": "Two lives, one promise, and a future built without giving either life away.",
+      "route": "Elena",
+      "unlock": "v2_end_elena"
+    },
+    "v2_ep_maya_01": {
+      "bg": "maya_date",
+      "speaker": "Narrator",
+      "text": "The following Saturday, Maya sends me a photograph of a dessert menu with three items circled. Our date begins with an argument about whether ordering three desserts counts as dinner. It ends with both of us deciding the answer is yes.",
+      "next": "v2_ep_maya_02"
+    },
+    "v2_ep_maya_02": {
+      "bg": "maya_date",
+      "speaker": "Maya",
+      "text": "I have a trial shift at the bakery next week. I'm going to give it a fair chance, and then decide what to do with the café. You may provide encouragement. You may not construct a five-year strategic plan unless specifically invited.",
+      "next": "v2_ep_maya_03"
+    },
+    "v2_ep_maya_03": {
+      "bg": "maya_date",
+      "speaker": "You",
+      "text": "Understood. I can offer coffee, company and excellent opinions about pastries. And I will be happy to see you regardless of which kitchen you end up working in.",
+      "next": "v2_ep_maya_04"
+    },
+    "v2_ep_maya_04": {
+      "bg": "maya_date",
+      "speaker": "Narrator",
+      "text": "She raises her cup. For years I thought going home meant becoming the person I used to be. With Maya, I discover that a familiar place can hold a new relationship, and that the person beside me is more important than any address.",
+      "next": "v2_end_maya"
+    },
+    "v2_end_maya": {
+      "type": "ending",
+      "title": "The Next Table",
+      "subtitle": "Love begins where neither of you has to stay the same.",
+      "route": "Maya",
+      "unlock": "v2_end_maya"
+    },
+    "v2_ep_iris_01": {
+      "bg": "iris_date",
+      "speaker": "Narrator",
+      "text": "A week later Iris meets me outside the harbour bookshop. She has brought no notebook, although she admits that a small folded map is hidden in her pocket. We spend two hours browsing and disagreeing pleasantly about the best book covers.",
+      "next": "v2_ep_iris_02"
+    },
+    "v2_ep_iris_02": {
+      "bg": "iris_date",
+      "speaker": "Iris",
+      "text": "I have a confession. I made a list of things I wanted to ask you, then decided the list was ridiculous and left it at home. So now I am going to ask an ordinary question. What would you like to do next weekend?",
+      "next": "v2_ep_iris_03"
+    },
+    "v2_ep_iris_03": {
+      "bg": "iris_date",
+      "speaker": "You",
+      "text": "Something neither of us has researched. A walk, perhaps, with absolutely no guarantee that we will end up where we intended. We could take a map for emergencies and then refuse to annotate it.",
+      "next": "v2_ep_iris_04"
+    },
+    "v2_ep_iris_04": {
+      "bg": "iris_date",
+      "speaker": "Narrator",
+      "text": "She laughs and agrees. Outside, the harbour is bright with morning sun. There is no urgent document waiting for us, no deadline and no obligation to make a discovery. For once, the most interesting thing is a question we have not answered yet.",
+      "next": "v2_end_iris"
+    },
+    "v2_end_iris": {
+      "type": "ending",
+      "title": "An Unwritten Chapter",
+      "subtitle": "A shared curiosity grows into something neither of you could have planned.",
+      "route": "Iris",
+      "unlock": "v2_end_iris"
+    },
+    "v2_ep_community_01": {
+      "bg": "festival",
+      "speaker": "Narrator",
+      "text": "Three months later, after a public review, the council approves a temporary community lease for part of the building, separate from the railway's safety arrangements. At a lantern festival, Owen introduces me to the new community-room coordinator. Iris has prepared a display of verified records. Maya serves coffee.",
+      "next": "v2_ep_community_02"
+    },
+    "v2_ep_community_02": {
+      "bg": "festival",
+      "speaker": "You",
+      "text": "I thought the station was something I had already lost. Now I understand that it was always changing. Maybe the point isn't to preserve every detail exactly as I remember it. Maybe it's to make sure the next people have a place to begin.",
+      "next": "v2_ep_community_03"
+    },
+    "v2_ep_community_03": {
+      "bg": "festival",
+      "speaker": "Narrator",
+      "text": "I lend the historical society a copy of one of my father's public maintenance notes for the display. Then I join the others at the table. Nobody needs to give a speech. We have another evening, and this time I intend to show up.",
+      "next": "v2_end_community"
+    },
+    "v2_end_community": {
+      "type": "ending",
+      "title": "The Lanterns of Bellweather",
+      "subtitle": "A hidden chapter unlocked through evidence, cooperation and a choice to help.",
+      "route": "Community",
+      "unlock": "v2_end_community"
+    },
+    "v2_ep_solo_01": {
+      "bg": "night",
+      "speaker": "Narrator",
+      "text": "The last train pulls out. I watch the station lights disappear behind the rain-speckled window and open my father's letter once more. I have his old pocket watch, a few new phone numbers, and a promise to stop treating every visit as something that must be justified.",
+      "next": "v2_ep_solo_02"
+    },
+    "v2_ep_solo_02": {
+      "bg": "station",
+      "speaker": "Narrator",
+      "text": "There is no perfect ending waiting at the next stop. The people I met tonight will have their own plans, and I will have mine. We can still be part of one another's lives without making the same decision about where those lives ought to go.",
+      "next": "v2_ep_solo_03"
+    },
+    "v2_ep_solo_03": {
+      "bg": "night",
+      "speaker": "Narrator",
+      "text": "When the conductor asks for my ticket, I realize I am no longer counting the minutes until I reach the city. I send three short messages: thank you, I'll call, and see you soon. This time I mean each of them.",
+      "next": "v2_end_solo"
+    },
+    "v2_end_solo": {
+      "type": "ending",
+      "title": "The Last Train Home",
+      "subtitle": "An honest farewell, a new beginning, and the freedom to choose your own future.",
+      "route": "Solo",
+      "unlock": "v2_end_solo"
     }
   }
 }

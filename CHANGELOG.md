@@ -1,3 +1,9 @@
+# Starlight Signal 2.0.0
+
+- Expanded the standalone story to three heroine routes, an evidence investigation and five endings.
+- Added 10 new locally rendered illustrations, four character profiles and a separate save namespace.
+- Added exhaustive route audit and updated browser tests, screenshots and player-facing documentation.
+
 # Changelog
 
 ## 1.2.3-oss

@@ -1,59 +1,73 @@
 <div align="center">
 
-# Starlight Signal
+# Starlight Signal: The Last Station
 
-### One letter. One night. Three possible futures.
+### Three lives. One last train. A town at a crossroads.
 
-A free, English-language romantic visual novel built with **Galgame Web Engine**.
+A free, English-language romantic visual novel and small-town mystery built with **Galgame Web Engine**.
 
-[![Download game](https://img.shields.io/badge/DOWNLOAD-PLAY%20OFFLINE-c89b56?style=for-the-badge)](https://github.com/bettercallcaleb/galgame-web-engine/releases/download/starlight-v1.0.0/Starlight-Signal.html)
+[![Download game](https://img.shields.io/badge/DOWNLOAD-PLAY%20OFFLINE-c89b56?style=for-the-badge)](https://github.com/bettercallcaleb/galgame-web-engine/releases/download/starlight-v2.0.0/Starlight-Signal.html)
 
-**867 KB · Windows / macOS / Linux · No installation · No internet required**
+**v2.0 · 2.3 MB · About 15 minutes per playthrough · No installation · Play offline**
 
 [Releases](https://github.com/bettercallcaleb/galgame-web-engine/releases) · [Game source](examples/starlight/) · [简体中文](README.zh-CN.md) · [Engine documentation](#build-your-own-visual-novel)
 
-<img src="docs/screenshots/starlight-title.webp" alt="Starlight Signal actual title screen: a rain-soaked coastal railway platform at night" width="100%">
+<img src="docs/screenshots/starlight-title.webp" alt="Actual title screen at Bellweather railway station" width="100%">
 
 </div>
 
-## The story
+## A town on the edge of goodbye
 
-The last train is delayed. Rain falls over a quiet coastal station, and a message from someone you haven't seen in years lights up your phone.
+After four years away, you return to Bellweather to collect your late father's belongings. The coastal station is scheduled to close on Monday. Your former first love has a letter for you, the café owner is facing a difficult decision, and a researcher needs your help finding a missing agreement.
 
-Elena is waiting in a small railway café. She has a letter, an opportunity far from home, and something she has been trying to tell you.
+The last train leaves at 11:40. You have one evening to decide what is worth saving, whom you want beside you, and whether going home has to mean staying there.
 
-Before the train leaves, you must decide what the two of you mean to each other. Will you make a promise, leave the future open, or finally say goodbye?
+## Meet the cast
 
-## Your choices shape the ending
+<img src="docs/screenshots/starlight-cast.webp" alt="Actual in-game character profiles of Elena, Maya, Iris and Owen" width="100%">
 
-<img src="docs/screenshots/starlight-choice.webp" alt="Actual gameplay: Elena talks about her new job and the player chooses how to respond" width="100%">
+| Character | Story |
+| --- | --- |
+| **Elena** | Your first love, now pursuing her own future at a mountain observatory. Can a relationship survive the distance? |
+| **Maya** | A warm, quick-witted café owner caught between her family's legacy and her own ambitions. |
+| **Iris** | A meticulous researcher looking for evidence that could change Bellweather's future. A new connection begins in the archives. |
+| **Owen** | The stationmaster and your father's former colleague, who holds memories and records you never knew existed. |
 
-Every decision matters. Listen, respond, and discover three different endings in a short, self-contained story.
+<div align="center">
+<img src="docs/screenshots/starlight-maya.webp" alt="Actual gameplay with Maya at her café" width="49%">
+<img src="docs/screenshots/starlight-iris.webp" alt="Actual gameplay with Iris in the archive" width="49%">
+</div>
 
-- **38 story nodes** and three endings to discover.
-- **Five original illustrated scenes**, from a rainy café to the coast at sunrise.
-- English dialogue, branching choices, and ambient rain audio.
-- Autosave, manual save slots, rollback, dialogue history, auto-play and read-only skip.
-- Unlockable scene gallery and ending collection.
+## Choose your own path
+
+<img src="docs/screenshots/starlight-routes.webp" alt="Actual branching choice between the three heroine routes" width="100%">
+
+Three distinct romance routes, an investigation into the station's history, a family-memory subplot, and a hidden community ending. Earlier choices change what evidence you can gather and which conclusions you can reach.
+
+- **168 story nodes**, approximately 6,900 English words across all routes.
+- **96 complete choice combinations**, six decisions per playthrough and five endings.
+- **14 illustrated scenes**, character profiles, and unlockable artwork.
+- Around 3,300–3,430 words on a single route, or about 15 minutes at 220 words per minute. Actual time depends on reading speed and choices.
+- Autosave, manual save slots, rollback, history, auto-play, read-only skip and ambient rain audio.
+
+<img src="docs/screenshots/starlight-elena.webp" alt="Actual dialogue with Elena" width="100%">
 
 ## How to play
 
-1. [Download Starlight-Signal.html](https://github.com/bettercallcaleb/galgame-web-engine/releases/download/starlight-v1.0.0/Starlight-Signal.html).
-2. Open the downloaded file in your browser.
-3. Select **Start**. Click the scene or press Enter / Space to advance the dialogue.
+1. [Download Starlight-Signal.html](https://github.com/bettercallcaleb/galgame-web-engine/releases/download/starlight-v2.0.0/Starlight-Signal.html).
+2. Open the downloaded file in a modern browser.
+3. Select **Start**. Click the scene or press Enter / Space to advance. Choose your answers to shape the ending.
 
-No Python, Node.js, local server, sign-in or additional assets are needed. Progress is stored locally in browsers that allow file-origin storage; otherwise, saves last for the session.
+No Python, Node.js, local server, sign-in or additional assets are needed. Progress is stored locally in browsers that allow file-origin storage; otherwise, saves last for the session. Version 2 uses a separate save namespace from the original short story.
 
-## Designed for small screens, too
+## Mobile layout
 
 <div align="center">
   <img src="docs/screenshots/starlight-mobile-title.webp" alt="Actual mobile title screen" width="32%">
-  <img src="docs/screenshots/starlight-mobile-choice.webp" alt="Actual mobile dialogue and choice screen" width="32%">
+  <img src="docs/screenshots/starlight-mobile-choice.webp" alt="Actual mobile route choice" width="32%">
 </div>
 
-The game adapts to portrait screens. Mobile browser support for opening downloaded HTML files varies.
-
-*All screenshots above were captured from the running game, not from concept art.*
+Mobile browser support for opening downloaded HTML varies. All screenshots on this page were captured from the running game, not from concept art.
 
 ---
 
@@ -91,6 +105,7 @@ Validate changes with:
 python3 build/audit_story.py
 python3 -m pip install pillow
 python3 build/audit_assets.py
+python3 build/audit_starlight.py
 ```
 
 See [example build instructions](examples/starlight/README.md) for the browser smoke test, and [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.

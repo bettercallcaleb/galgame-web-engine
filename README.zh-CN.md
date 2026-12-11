@@ -1,27 +1,33 @@
-# Starlight Signal · 星光信号
+# Starlight Signal: The Last Station · 星光信号：最后一站
 
-一封信，一个雨夜，三种未来。
+三段人生，一班末班车，一座站在人生十字路口的小镇。
 
-一款基于 Galgame Web Engine 的免费英文视觉小说。多年未见的 Elena 即将搭乘末班列车离开。你们在海边车站的咖啡馆重逢，今晚的选择将决定彼此的未来。
+你阔别四年后回到海边小镇 Bellweather，却发现车站即将关闭。昔日恋人 Elena 带来一封信，咖啡馆老板 Maya 正面临自己的选择，历史研究员 Iris 希望寻找失踪的协议，而站长 Owen 知道关于你父亲的往事。
 
-**[下载游戏（867 KB）](https://github.com/bettercallcaleb/galgame-web-engine/releases/download/starlight-v1.0.0/Starlight-Signal.html)**
+**[下载 v2.0（2.3 MB）](https://github.com/bettercallcaleb/galgame-web-engine/releases/download/starlight-v2.0.0/Starlight-Signal.html)**
 
-下载 HTML 文件后直接用浏览器打开，无需安装、启动服务器或联网。
+下载 HTML 文件后直接用浏览器打开，无需安装、服务器或联网。全英文对白。
 
-![游戏真实标题界面](docs/screenshots/starlight-title.webp)
+![真实游戏标题界面](docs/screenshots/starlight-title.webp)
 
-## 游戏玩法
+## 角色与支线
 
-38 个剧情节点，5 张原创场景图，3 个结局。点击画面或按 Enter / Space 推进对话，点击选项决定剧情走向。支持存读档、回退、历史记录、自动播放和画廊。
+![游戏人物图鉴](docs/screenshots/starlight-cast.webp)
 
-![游戏真实对白与选项界面](docs/screenshots/starlight-choice.webp)
+三条独立感情线、车站历史调查、家庭回忆支线、隐藏社区结局。不同选择会改变后续情节及结局。
+
+- 168 个剧情节点、14 张插画、5 个结局，96 种完整选择组合。
+- 单次路线约 3300–3430 个英文词，以每分钟 220 词估算约 15 分钟。
+- 支持存读档、回退、历史记录、自动播放、人物图鉴及画廊。
+
+![真实路线选择画面](docs/screenshots/starlight-routes.webp)
 
 <div align="center">
 <img src="docs/screenshots/starlight-mobile-title.webp" alt="手机端标题界面" width="32%">
 <img src="docs/screenshots/starlight-mobile-choice.webp" alt="手机端对白界面" width="32%">
 </div>
 
-以上均为实际运行截图。移动端浏览器对本地 HTML 文件的支持有所不同。
+点击画面或按 Enter / Space 推进对白。以上均为实际运行截图。移动端浏览器对本地 HTML 文件的支持有所不同。新版存档与初版分开。
 
 ## 使用引擎制作自己的游戏
 

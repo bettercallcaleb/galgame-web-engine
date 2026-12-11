@@ -15,5 +15,6 @@ jobs:
       - run: pip install pillow
       - run: python3 build/audit_story.py
       - run: python3 build/audit_assets.py
+      - run: python3 build/audit_starlight.py
       - run: python3 build/package_starlight.py
       - run: git diff --exit-code -- examples/starlight/Starlight-Signal.html
