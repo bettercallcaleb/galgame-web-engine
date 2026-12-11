@@ -16,7 +16,7 @@ h1,.endingTitle{font-family:Georgia,serif;letter-spacing:-.025em;font-weight:400
 .choice{font-size:14px;background:#24354d;color:#fff7e9;border:1px solid #a88e65;text-align:left;padding:10px 14px}
 .choice:hover,.choice:focus-visible{background:#455b77}
 #hint{font-size:11px;min-height:12px;margin-top:6px}
-#stats,#relationshipBtn,#routeBtn,#musicBtn,#charactersBtn,#achievementsBtn{display:none!important}
+#stats,#relationshipBtn,#routeBtn,#musicBtn,#achievementsBtn{display:none!important}
 #topbar{justify-content:flex-end}
 #endingMeta{display:none}
 .endingInner{border:1px solid #a88e65}
@@ -26,3 +26,8 @@ button:focus-visible{outline:2px solid #ffe1a3;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 .settingsRow[hidden]{display:none}
 #rainLayer{opacity:0!important}
+
+#dialogueBox{max-height:75vh;overflow-y:auto} .profileCard img{object-fit:cover;object-position:center} .profileCard p{font-size:13px;line-height:1.5}
+.profileGrid{grid-template-columns:repeat(4,minmax(0,1fr));max-height:calc(75vh - 100px);overflow-y:auto;padding:0 3px 5px}
+.profileCard{min-width:0;padding:10px}.profileCard img{height:125px}.profileCard h3{font-size:18px}.profileCard p{font-size:12px}
+@media(max-width:720px){.profileGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.profileCard img{height:130px}.profileCard p{font-size:12px}}
