@@ -2,7 +2,9 @@
 
 An English short visual novel about a late-night reunion at a coastal railway station.
 
-**Play offline:** download [Starlight-Signal.html](Starlight-Signal.html), save it locally, and open it in a modern desktop browser. No installation, server, account or network connection is required. Mobile browser file-opening support varies.
+![Actual gameplay](../../docs/screenshots/starlight-choice.webp)
+
+**Play offline:** download [Starlight-Signal.html](https://github.com/bettercallcaleb/galgame-web-engine/releases/download/starlight-v1.0.0/Starlight-Signal.html), save it locally, and open it in a modern desktop browser. No installation, server, account or network connection is required. Mobile browser file-opening support varies.
 
 - 38 story nodes, three endings and seven choice options.
 - Five original scene illustrations, rain ambience, history, rollback, saves and an unlockable gallery.
